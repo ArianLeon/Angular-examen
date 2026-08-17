@@ -1,0 +1,27 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+  <a class="navbar-brand" routerLink="/">FacilPago</a>
+  <div class="collapse navbar-collapse">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+          Mantenedores Pagos
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" routerLink="/bloques">Registro de Bloques</a></li>
+          <li><a class="dropdown-item" routerLink="/departamentos">Registro de Departamentos</a></li>
+          <li><a class="dropdown-item" routerLink="/condominos">Registro de Condóminos</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item" routerLink="/pagos">Pagos de Alícuota y servicios</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <router-outlet></router-outlet>
+</div>
+
+
+
+5
